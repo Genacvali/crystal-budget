@@ -40,10 +40,10 @@ https://<PROJECT_REF>.supabase.co/functions/v1/telegram-bot
 
 `<PROJECT_REF>` — это ID вашего проекта в Supabase (например из `.env`: `VITE_SUPABASE_PROJECT_ID` или домен из `VITE_SUPABASE_URL`).
 
-Пример: если `VITE_SUPABASE_URL=https://wsuqpdunvytwctsgzgfr.supabase.co`, то URL вебхука:
+Пример: если `VITE_SUPABASE_URL=https://<PROJECT_REF>.supabase.co`, то URL вебхука:
 
 ```
-https://wsuqpdunvytwctsgzgfr.supabase.co/functions/v1/telegram-bot
+https://<PROJECT_REF>.supabase.co/functions/v1/telegram-bot
 ```
 
 ---
@@ -60,7 +60,7 @@ curl "https://api.telegram.org/botYOUR_BOT_TOKEN/setWebhook?url=YOUR_FUNCTION_UR
 Пример:
 
 ```bash
-curl "https://api.telegram.org/bot123456:ABC-DEF/setWebhook?url=https://wsuqpdunvytwctsgzgfr.supabase.co/functions/v1/telegram-bot"
+curl "https://api.telegram.org/bot123456:ABC-DEF/setWebhook?url=https://<PROJECT_REF>.supabase.co/functions/v1/telegram-bot"
 ```
 
 В ответе должно быть: `{"ok":true,"result":true,"description":"Webhook was set"}`.
